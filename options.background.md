@@ -4,7 +4,8 @@ Default value: `''`
 A string value that specifies a color to be used as a background. By default it is empty,
 which means to use a transparent background.
 
-Valid CSS color constants can be used as this property's value. Please consult
+Valid CSS color constants can be used as this property's value: `'black'`, `'#123456'`,
+`'#123'`, `'RGB(123, 45, 67)'`, and so on. Please consult
 [CSS Color Module Level 4](http://dev.w3.org/csswg/css-color/) for more details.
 
 ## Examples
