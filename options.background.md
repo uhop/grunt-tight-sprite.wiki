@@ -17,7 +17,6 @@ Use the default (a transparent background):
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       cwd: "images/icons",
       src: ["**/*.png"],
@@ -34,7 +33,6 @@ Use `white` as a background:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         background: "white"
@@ -54,7 +52,6 @@ Use `red` as a background:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         background: "#f00"
@@ -74,7 +71,6 @@ Use `green` as a background:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         background: "#00FF00"
@@ -94,7 +90,6 @@ Use `blue` as a background:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         background: "RGB(0, 0, 255)"
