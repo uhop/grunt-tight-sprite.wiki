@@ -3,6 +3,7 @@ Welcome to the grunt-tight-sprite wiki!
 Following documentation is available:
 
 - [Getting Started](wiki/Getting-Started) -- describes how to use the plugin.
+- [Workflow](wiki/Workflow) -- how to setup a sane workflow with `grunt-tight-sprite`, and why.
 - [FAQ](wiki/FAQ) -- you know what FAQ is :-)
 
 All options are documented with multiple examples:
