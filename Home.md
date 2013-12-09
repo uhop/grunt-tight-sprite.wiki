@@ -1,1 +1,31 @@
 Welcome to the grunt-tight-sprite wiki!
+
+Following documentation is available:
+
+- [Getting started](./Getting%20started) -- describes how to use the plugin.
+- [FAQ](./FAQ) -- you know what FAQ is :-)
+
+All options are documented with multiple examples:
+
+- [options.absolute](./options.absolute) --
+  indicates to use an absolute path of a generated sprite image in CSS. Default: `false`.
+- [options.background](./options.background) --
+  specifies a color to be used as a background. Default: transparent.
+- [options.classPrefix](./options.classPrefix) --
+  prefix for generated CSS class names. Default: `'sprite_'`.
+- [options.cssDest](./options.cssDest) --
+  file name for a generated CSS file. Default: the same as `dest`, but with `'.css'` extension.
+- [options.jpeg](./options.jpeg) --
+  object, when specified it generates JPEG, or PNG when `null`. Default: `null` (PNG).
+- [options.silent](./options.silent) --
+  suppress all informational output to console. Default: `false`.
+- [options.template](./options.template) --
+  string template to generate individual entries corresponding to original source images
+  in a sprite's CSS file.
+- [options.templateFile](./options.templateFile) --
+  alternative way to specify a template as an external file. Default: none.
+
+If you have any questions, do not hesitate to email me. You can open issues for found bugs
+or enhancement ideas in [Issues](https://github.com/uhop/grunt-tight-sprite/issues).
+
+Happy sprite hunting!
