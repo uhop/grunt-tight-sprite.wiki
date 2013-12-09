@@ -45,7 +45,7 @@ for that, and other similar things:
 
 Use post-processing steps to alter the output.
 
-### Can I produce WEBP or JPEG XR slides?
+### Can I produce WEBP or JPEG XR sprites?
 
 Not directly. Produce a PNG or JPEG, and post-process it to your liking.
 
