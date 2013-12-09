@@ -76,3 +76,8 @@ running install again:
 ```
 export LINK=g++
 ```
+
+### What layout engine is used?
+
+A special layout engine was designed for this project called
+[tight-sprite](https://github.com/uhop/tight-sprite).
