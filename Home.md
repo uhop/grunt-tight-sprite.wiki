@@ -2,8 +2,8 @@ Welcome to the grunt-tight-sprite wiki!
 
 Following documentation is available:
 
-- [Getting Started](./Getting-Started) -- describes how to use the plugin.
-- [FAQ](./FAQ) -- you know what FAQ is :-)
+- [Getting Started](Getting-Started) -- describes how to use the plugin.
+- [FAQ](FAQ) -- you know what FAQ is :-)
 
 All options are documented with multiple examples:
 
