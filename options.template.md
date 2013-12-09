@@ -60,7 +60,6 @@ A custom template used for debugging:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         template: [
