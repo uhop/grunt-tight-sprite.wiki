@@ -15,6 +15,8 @@ All options are documented with multiple examples:
   prefix for generated CSS class names. Default: `'sprite_'`.
 - [options.cssDest](wiki/options.cssDest) --
   file name for a generated CSS file. Default: the same as `dest`, but with `'.css'` extension.
+- [options.includeExt](wiki/options.includeExt) --
+  include image file's extension in a generated CSS class name. Default: `false`.
 - [options.jpeg](wiki/options.jpeg) --
   object, when specified it generates JPEG, or PNG when `null`. Default: `null` (PNG).
 - [options.silent](wiki/options.silent) --
