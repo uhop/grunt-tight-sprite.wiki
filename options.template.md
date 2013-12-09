@@ -87,16 +87,16 @@ It will produce a following fragment:
 
 ```css
 .sprite_x16_address_16_png {
-  /* image: /home/project/images/icons/16x16/tool.png */
-  /* short: 16x16/tool.png */
+  /* image: /home/project/images/icons/16x16/address.png */
+  /* short: 16x16/address.png */
   background-position: -1568px -144px;
   width: 16px;
   height: 16px;
 }
 
 .sprite_x16_block_16_png {
-  /* image: /home/project/images/icons/16x16/help.png */
-  /* short: 16x16/help.png */
+  /* image: /home/project/images/icons/16x16/block.png */
+  /* short: 16x16/block.png */
   background-position: -1584px -144px;
   width: 16px;
   height: 16px;
