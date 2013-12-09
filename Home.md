@@ -1,0 +1,1 @@
+Welcome to the grunt-tight-sprite wiki!
