@@ -24,7 +24,6 @@ Default configuration:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       cwd: "images/icons",
       src: ["**/*.png"],
@@ -50,11 +49,10 @@ Include image file's extensions, while generating CSS class names:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         includeExt: true
-      }
+      },
       cwd: "images/icons",
       src: ["**/*.png"],
       dest: "images/icons.png"
