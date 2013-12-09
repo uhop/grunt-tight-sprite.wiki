@@ -24,7 +24,6 @@ Default configuration:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       cwd: "images/icons",
       src: ["**/*.png"],
@@ -43,7 +42,6 @@ JPEG of quality 85:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         jpeg: {
@@ -67,7 +65,6 @@ Regular PNG:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         jpeg: null
@@ -89,7 +86,6 @@ JPEG of quality 90:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         jpeg: {
@@ -113,7 +109,6 @@ Regular PNG with an automatic file extension:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       cwd: "images/icons",
       src: ["**/*.png"],
@@ -132,7 +127,6 @@ Progressive JPEG with an automatic file extension:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         jpeg: {
