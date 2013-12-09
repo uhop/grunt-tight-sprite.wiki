@@ -24,7 +24,6 @@ Default configuration:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       cwd: "images/icons",
       src: ["**/*.png"],
@@ -52,7 +51,6 @@ Different placement of a CSS file:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       cwd: "images/icons",
       src: ["**/*.png"],
@@ -81,7 +79,6 @@ Absolute link to a sprite:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         absolute: true
