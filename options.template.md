@@ -85,7 +85,7 @@ grunt.initConfig({
 It will produce a following fragment:
 
 ```css
-.sprite_x16_address_16_png {
+.sprite_x16_address_16 {
   /* image: /home/project/images/icons/16x16/address.png */
   /* short: 16x16/address.png */
   background-position: -1568px -144px;
@@ -93,7 +93,7 @@ It will produce a following fragment:
   height: 16px;
 }
 
-.sprite_x16_block_16_png {
+.sprite_x16_block_16 {
   /* image: /home/project/images/icons/16x16/block.png */
   /* short: 16x16/block.png */
   background-position: -1584px -144px;
