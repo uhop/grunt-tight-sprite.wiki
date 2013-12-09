@@ -21,7 +21,6 @@ Default configuration:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       cwd: "images/icons",
       src: ["**/*.png"],
@@ -49,7 +48,6 @@ Different prefix:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         classPrefix: "icons-"
@@ -78,7 +76,6 @@ No prefix:
 ```js
 grunt.initConfig({
   tight_sprite: {
-    // describe my sprite
     icons: {
       options: {
         classPrefix: ""
