@@ -40,7 +40,7 @@ in `/home/project/images/icons.css`.
 The generated CSS files will include a relative path to the sprite:
 
 ```css
-.sprite_16x16_tool_png { background: url(icons.png) ...}
+.sprite_16x16_tool { background: url(icons.png) ...}
 ...
 ```
 
@@ -68,7 +68,7 @@ in `/home/project/css/icons.css`.
 The generated CSS files will include a relative path to the sprite:
 
 ```css
-.sprite_16x16_tool_png { background: url(../images/icons.png) ...}
+.sprite_16x16_tool { background: url(../images/icons.png) ...}
 ...
 ```
 
@@ -99,6 +99,6 @@ in `/home/project/css/icons.css`.
 The generated CSS files will include an absolute path to the sprite:
 
 ```css
-.sprite_16x16_tool_png { background: url(/home/project/images/icons.png) ...}
+.sprite_16x16_tool { background: url(/home/project/images/icons.png) ...}
 ...
 ```
