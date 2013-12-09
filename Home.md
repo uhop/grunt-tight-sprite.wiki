@@ -20,6 +20,8 @@ All options are documented with multiple examples:
   include image file's extension in a generated CSS class name. Default: `false`.
 - [options.jpeg](wiki/options.jpeg) --
   object, when specified it generates JPEG, or PNG when `null`. Default: `null` (PNG).
+- [options.includePath](wiki/options.includePath) --
+  include image file's path in a generated CSS class name. Default: `true`.
 - [options.silent](wiki/options.silent) --
   suppress all informational output to console. Default: `false`.
 - [options.template](wiki/options.template) --
