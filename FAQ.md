@@ -31,6 +31,9 @@ No.
 Yes. In fact any kind of text format is possible. See [options.template](./options.template)
 and [options.templateFile](./options.templateFile) for more details.
 
+You may want to specify [options.cssDest](./options/cssDest) with an appropriate extension,
+rather than rely on a default behavior, which uses always `'.css'` extension.
+
 ### Generated sprites can be compressed better.
 
 True. Canvas is bad at producing a well-compressed file. I use a post-processing
