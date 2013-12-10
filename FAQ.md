@@ -26,6 +26,11 @@ Yes. See [options.jpeg](./options.jpeg) for more details.
 
 No.
 
+### Can I create SASS/LESS/Stylus file instead of CSS?
+
+Yes. In fact any kind of text format is possible. See [options.template](./options.template)
+and [options.templateFile](./options.templateFile) for more details.
+
 ### Generated sprites can be compressed better.
 
 True. Canvas is bad at producing a well-compressed file. I use a post-processing
