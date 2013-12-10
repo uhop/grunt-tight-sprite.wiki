@@ -38,8 +38,9 @@ using an appropriate extension, rather than rely on a default behavior, which al
 
 ### Generated sprites can be compressed better.
 
-True. Canvas is bad at producing a well-compressed file. I use a post-processing
-for that, and other similar things:
+True. Canvas is bad at producing a well-compressed file. I always use a post-processing
+for that, and for other similar things, e.g., generating different browser-specific
+formats for sprites:
 
 - to optimize PNG I run `zopflipng` to losslessly compress the result even further.
   See [Recipe: compress PNG with zopflipng](./Recipe:-compress-PNG-with-zopflipng) for more details.
