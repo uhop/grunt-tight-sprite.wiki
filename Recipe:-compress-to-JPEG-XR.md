@@ -32,7 +32,7 @@ grunt.initConfig({
   },
   exec: {
     compress_icons: {
-        cmd: "convert <%= tight_sprite.icons.dest %> -format "jxr" <%= tight_sprite.icons.dest %>.jxr"
+        cmd: 'convert <%= tight_sprite.icons.dest %> -format "jxr" <%= tight_sprite.icons.dest %>.jxr'
     }
   }
 });
