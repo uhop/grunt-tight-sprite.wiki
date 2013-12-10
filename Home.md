@@ -34,7 +34,7 @@ Useful recipes how to improve your sprites even further:
 
 - [Compress PNG with zopflipng](wiki/Recipe:-compress-PNG-with-zopflipng).
 - [Compress JPEG with jpegtran](wiki/Recipe:-compress-JPEG-with-jpegtran).
-- [Compress PNG to WebP](wiki/Recipe:-compress-PNG-to-WebP).
+- [Compress to WebP](wiki/Recipe:-compress-to-WebP).
 
 If you have any questions, do not hesitate to email me. You can open issues for found bugs
 or enhancement ideas in [Issues](https://github.com/uhop/grunt-tight-sprite/issues).
