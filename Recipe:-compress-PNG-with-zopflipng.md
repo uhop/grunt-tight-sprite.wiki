@@ -36,9 +36,9 @@ grunt.initConfig({
   exec: {
     compress_icons: {
         cmd: [
-          'zopflipng -m <%= tight_sprite.icons.dest %> <%= tight_sprite.icons.dest %>.zopfli',
-          'mv <%= tight_sprite.icons.dest %>.zopfli <%= tight_sprite.icons.dest %>'
-        ].join(' && ')
+          "zopflipng -m <%= tight_sprite.icons.dest %> <%= tight_sprite.icons.dest %>.zopfli",
+          "mv <%= tight_sprite.icons.dest %>.zopfli <%= tight_sprite.icons.dest %>"
+        ].join(" && ")
     }
   }
 });
