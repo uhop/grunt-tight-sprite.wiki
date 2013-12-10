@@ -24,7 +24,7 @@ Yes. See [options.jpeg](./options.jpeg) for more details.
 
 ### Can I create a progressive PNG?
 
-No.
+Not directly. You may want to use a post-processing for that.
 
 ### Can I create SASS/LESS/Stylus file instead of CSS?
 
