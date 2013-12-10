@@ -49,8 +49,8 @@ The same information split on several lines for your convenience:
 A fragment of CSS file generated with the default template:
 
 ```css
-.sprite_x16_address_16_png {background: url(sprite1.png) -1568px -144px no-repeat; width: 16px; height: 16px;}
-.sprite_x16_block_16_png {background: url(sprite1.png) -1584px -144px no-repeat; width: 16px; height: 16px;}
+.sprite_x16_address_16 {background: url(sprite1.png) -1568px -144px no-repeat; width: 16px; height: 16px;}
+.sprite_x16_block_16 {background: url(sprite1.png) -1584px -144px no-repeat; width: 16px; height: 16px;}
 ...
 ```
 
