@@ -46,7 +46,7 @@ for that, and other similar things:
 - to optimize JPEG I use `jpegtran`, which is a part of standard tools available
   on Linux, and other platforms.
   See [Recipe: compress JPEG with jpegtran](./Recipe:-compress-JPEG-with-jpegtran) for more details.
-- to produce WEBP, I generate PNG, and convert it with `cwebp`, which is readily
+- to produce WebP, I generate PNG, and convert it with `cwebp`, which is readily
   available on Linux, and other platforms. 
   See [Recipe: compress to WebP](./Recipe:-compress-to-WebP) for more details.
 - to produce JPEG XR, I suggest to generate a PNG file, and convert it with
@@ -59,7 +59,7 @@ Use post-processing steps to alter the output. Good examples are
 [Recipe: compress PNG with zopflipng](./Recipe:-compress-PNG-with-zopflipng)
 and [Recipe: compress JPEG with jpegtran](./Recipe:-compress-JPEG-with-jpegtran).
 
-### Can I produce WEBP or JPEG XR sprites?
+### Can I produce WebP or JPEG XR sprites?
 
 Not directly. Produce a PNG or JPEG, and post-process it to your liking. See
 [Recipe: compress to WebP](./Recipe:-compress-to-WebP) and
