@@ -22,6 +22,10 @@ When it is instantiated following variables are available:
 - **url** -- a relative or absolute path of a generated sprite. See
   [options.absolute](./options.absolute) for details.
 
+Sometimes we need derived values not presented in the above table. Do not forget that
+`template()` accepts arbitrary JavaScript expressions, so it is possible to calculate
+what we need using the provided basic information.
+
 ## Default
 
 The default value is:
