@@ -17,6 +17,8 @@ make zopflipng
 Now you can move it to be in your default path, or call it directly by absolute name.
 The example below assumes a default path.
 
+## Gruntfile
+
 Now we are ready to write a gruntfile:
 
 ```js
