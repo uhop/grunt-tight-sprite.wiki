@@ -28,34 +28,42 @@ No.
 
 ### Can I create SASS/LESS/Stylus file instead of CSS?
 
-Yes. In fact any kind of text format is possible. See [options.template](./options.template)
+Yes. In fact any kind of text format is possible including JSON, XML, and, of course,
+a format of your favorite CSS preprocessor. See [options.template](./options.template)
 and [options.templateFile](./options.templateFile) for more details.
 
-You may want to specify [options.cssDest](./options/cssDest) with an appropriate extension,
-rather than rely on a default behavior, which uses always `'.css'` extension.
+You may want to specify an output file directly with [options.cssDest](./options/cssDest)
+using an appropriate extension, rather than rely on a default behavior, which always uses
+`'.css'`.
 
 ### Generated sprites can be compressed better.
 
 True. Canvas is bad at producing a well-compressed file. I use a post-processing
 for that, and other similar things:
 
-- to optimize PNG I run `zopflipng` to losslessly compress the result even further. See
-  https://code.google.com/p/zopfli/ for details.
+- to optimize PNG I run `zopflipng` to losslessly compress the result even further.
+  See [Recipe: compress PNG with zopflipng](./Recipe:-compress-PNG-with-zopflipng) for more details.
 - to optimize JPEG I use `jpegtran`, which is a part of standard tools available
-  on Linux, and other platforms. See http://jpegclub.org/jpegtran/ for more details.
+  on Linux, and other platforms.
+  See [Recipe: compress JPEG with jpegtran](./Recipe:-compress-JPEG-with-jpegtran) for more details.
 - to produce WEBP, I generate PNG, and convert it with `cwebp`, which is readily
-  available on Linux, and other platforms. See
-  https://developers.google.com/speed/webp/docs/cwebp for more details.
+  available on Linux, and other platforms. 
+  See [Recipe: compress to WebP](./Recipe:-compress-to-WebP) for more details.
 - to produce JPEG XR, I suggest to generate a PNG file, and convert it with
   [ImageMagick](http://www.imagemagick.org/script/formats.php) to JXR.
+  See [Recipe: compress to JPEG XR](./Recipe:-compress-to-JPEG-XR) for more details.
 
 ### I am missing some parameters for fine-tuning.
 
-Use post-processing steps to alter the output.
+Use post-processing steps to alter the output. Good examples are
+[Recipe: compress PNG with zopflipng](./Recipe:-compress-PNG-with-zopflipng)
+and [Recipe: compress JPEG with jpegtran](./Recipe:-compress-JPEG-with-jpegtran).
 
 ### Can I produce WEBP or JPEG XR sprites?
 
-Not directly. Produce a PNG or JPEG, and post-process it to your liking.
+Not directly. Produce a PNG or JPEG, and post-process it to your liking. See
+[Recipe: compress to WebP](./Recipe:-compress-to-WebP) and
+[Recipe: compress to JPEG XR](./Recipe:-compress-to-JPEG-XR) for more details.
 
 ### Why do I have to use post-processing steps?
 
