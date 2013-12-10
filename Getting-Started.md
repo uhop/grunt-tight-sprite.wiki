@@ -30,5 +30,5 @@ grunt.initConfig({
       dest: "tests/icons/sprite1.png"
     }
   }
-})
+});
 ```
