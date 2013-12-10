@@ -1,5 +1,6 @@
-WebP is a next generation image format, which provides advanced compression options.
-While `grunt-tight-sprite` doesn't produce it directly, it is easy to create one from PNG.
+WebP is a next generation image format spearheaded by Google, which provides advanced compression options.
+While `grunt-tight-sprite` doesn't produce it directly, it is easy to create one.
+
 While there are many utilities to do this compressing as a post-processing step, I came to rely on
 [cwebp](https://developers.google.com/speed/webp/docs/cwebp). In this recipe I call it using
 [grunt-exec](https://npmjs.org/package/grunt-exec) plugin.
