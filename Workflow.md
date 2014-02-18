@@ -69,7 +69,7 @@ On one project I spent a lot of time converting it to use sprites. This is the p
    especially for mobile browsers.
 4. Postmortem: the resulting sprite was too big on two accounts:
    1. It was a bigger file size-wise than all images before combined.
-   2. The resulting image was so big pixel-wise, it crashed by image previewer.
+   2. The resulting image was so big pixel-wise, it crashed an image previewer.
 
    The first one was due to different compression needs of different images
    (e.g., photos vs. graphics), while the second was due to a sub-par packing, which produced
