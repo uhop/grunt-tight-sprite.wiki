@@ -64,7 +64,7 @@ On one project I spent a lot of time converting it to use sprites. This is the p
 
 2. Decide what images should go into a sprite, and which shouldn't for technical or business reasons.
    For example, some big images, dynamically generated images, or frequently modified images should be
-   skipped. It required to split them off into separate CSS files.
+   skipped. They should go into separate CSS files.
 3. Finally I am done, and can run the tool. The result was horrible, even worse than it was before
    especially for mobile browsers.
 4. Postmortem: the resulting sprite was too big on two accounts:
