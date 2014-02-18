@@ -85,7 +85,7 @@ On one project I spent a lot of time converting it to use sprites. This is the p
    to take lightly.
 6. In order to combat the second problem I had to "help" the algorithm manually, and sorted
    all images into two piles: small ones, and big ones. Having more or less homogeneous images
-   in each pile increased a number of sprites, but greatly reduces the waste.
+   in each pile increased a number of sprites, but greatly reduced the waste.
 
 After more profiling, and analysis, I ended up with three sprites: a JPEG one, a PNG one with big chunks,
 a PNG one with small chunks. Given that they replaced hundreds of individual images, the result was
