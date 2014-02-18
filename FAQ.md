@@ -70,7 +70,7 @@ Not directly. Produce a PNG or JPEG, and post-process it to your liking. See
 
 `grunt-tight-sprite` does one thing, and it does it well. In order to support
 a separation of concerns, it was decided to keep it short and sweet delegating
-where possible to other specialized tools.
+to other specialized tools when possible.
 
 ### How to run external commands as post-processing steps?
 
