@@ -17,7 +17,7 @@ There are numerous technical problems with this approach:
   or a manual mark-up with pseudo-comments in order to extract needed information.
 - Editing of existing CSS and HTML is hard, so many tools opt for producing new files,
   which should be manually integrated into the application.
-- Incorporating new images, and deleted old ones begins usually with manual editing of a CSS file.
+- Incorporating new images, and deleting old ones begins usually with manual editing of a CSS file.
 - Separating images to different sprites is complicated. It is not recommended to mix
   images of different types in a single sprite (e.g., photos vs. sharp graphics) due to
   different compression requirements (e.g., JPEG vs. PNG). Common solutions are separating
