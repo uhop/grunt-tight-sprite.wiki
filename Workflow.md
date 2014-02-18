@@ -89,7 +89,7 @@ On one project I spent a lot of time converting it to use sprites. This is the p
 
 After more profiling, and analysis, I ended up with three sprites: a JPEG one, a PNG one with big chunks,
 a PNG one with small chunks. Given that they replaced hundreds of individual images, the result was
-tremendous. But during the process I touched all HTML files in the project, and heavily edited
+tremendously positive. But during the process I touched all HTML files in the project, and heavily edited
 all CSS files. In order to achieve what I wanted (3 sprites) I had to rearrange CSS, add
 pseudo-comments, so the tool could assign images to corresponding sprites, and reformat CSS,
 which was not understood by tool (e.g., `background` should be split to `background-image`,
