@@ -133,3 +133,5 @@ Let's go over it in details. We assume that we have file called `image.png` and 
    2. `try_files` tries `image.png`. It is served, if found.
    3. Otherwise `try_files` tries again `image.png` (the original file). While it is clearly redundant, it is unlikely that image is not found. If this is a common situation for an application you develop, remember that nginx caches files, so it will be amortized.
    4. Otherwise "not found" is returned.
+
+`try_files` is a core module directive. It may check files on disk, redirect to proxies, or internal locations, and return error codes, all in one directive. See [try_files](http://nginx.org/en/docs/http/ngx_http_core_module.html#try_files) for more details.
