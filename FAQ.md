@@ -55,6 +55,10 @@ formats for sprites:
   [ImageMagick](http://www.imagemagick.org/script/formats.php) to JXR.
   See [Recipe: compress to JPEG XR](./Recipe:-compress-to-JPEG-XR) for more details.
 
+### How to serve WebP conditionally?
+
+Right now our clients have a mix of browsers that support enhanced image formats like WebP, and some that don't. In order to be practical we should be able to serve images/sprites conditionally. It is clearly possible. See [Recipe: serve WebP with nginx conditionally](./Recipe:-serve-WebP-with-nginx-conditionally) for more details.
+
 ### I am missing some parameters for fine-tuning.
 
 Use post-processing steps to alter the output. Good examples are
