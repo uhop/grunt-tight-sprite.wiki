@@ -22,7 +22,7 @@ Let's assume following:
 
 ## Solution
 
-Contrary to a popular opinion, conditional serving of images do not require `if` nor `rewrite`, and can be implemented with more lightweight `map` and `try_files`:
+Contrary to popular beliefs, conditional serving of images do not require `if` nor `rewrite`, and can be implemented with more lightweight `map` and `try_files`:
 
 ```nginx
 user www-data;
@@ -105,7 +105,7 @@ This `http`-level snippet defines a variable called `$webp_suffix`, which depend
 
 Strictly speaking defining a default as an empty string is superfluous: this is the default behavior anyway. I added this excessive line here for clarity.
 
-Interesting thing about nginx's variable is that they are all lazily calculated, so we can define a lot of them without slowing down our server --- only variables, which we actually use, will be calculated. In particular, it means that adding our variable does not affect serving other non-image files.
+Interesting thing about nginx's variable is that they are all lazily calculated, so we can define a lot of them without slowing down our server --- only variables, which we actually use, will be calculated. In our case, it means that adding our variable does not affect serving other non-image files.
 
 ### `try_files`
 
@@ -119,7 +119,7 @@ This `location`-level directive checks files conditionally breaking on success:
 
 1. Checks a file + a possible `".webp"` suffix, and serves it, if it is found.
 2. Checks a file as it was requested, and serves it, if it is found.
-3. Send HTTP404 (AKA "not found"), if not found.
+3. Send `HTTP404` (AKA "not found"), if not found.
 
 Let's go over it in details. We assume that we have file called `image.png` and its possible counterpart `image.png.webp`.
 
