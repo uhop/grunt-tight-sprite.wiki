@@ -35,6 +35,7 @@ Useful recipes how to improve your sprites even further:
 - [Compress PNG with zopflipng](wiki/Recipe:-compress-PNG-with-zopflipng).
 - [Compress JPEG with jpegtran](wiki/Recipe:-compress-JPEG-with-jpegtran).
 - [Compress to WebP](wiki/Recipe:-compress-to-WebP).
+- [Serve WebP with nginx conditionally](wiki/Recipe:-serve-WebP-with-nginx-conditionally).
 - [Compress to JPEG XR](wiki/Recipe:-compress-to-JPEG-XR).
 
 If you have any questions, do not hesitate to email me. You can open issues for found bugs
