@@ -212,3 +212,5 @@ One possible scenario:
   CSS classes, and `sprite-p.css` and `sprite-j.css` are properly included
   in HTML files.
 - Profit! :-)
+
+Do not forget to check common recipes listed [on the main Wiki page](./). If you stuck, or have some questions, please check [FAQ](./FAQ), which is constantly updated to cover more and more ground.
