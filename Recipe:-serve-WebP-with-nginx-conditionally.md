@@ -78,7 +78,7 @@ http {
 
 For your convenience, the snippet above was placed in [GitHub Gist](https://gist.github.com/uhop/9177153).
 
-## Important parts
+## How it works
 
 Only three parts are important: mime.types should list `webp`, we should define a variable depending on `Accept` header, and we should use it in `try_files`.
 
