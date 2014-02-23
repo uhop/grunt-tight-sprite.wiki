@@ -101,7 +101,7 @@ map $http_accept $webp_suffix {
 }
 ```
 
-This `http`-level snippet defines a variable called `$webp_suffix`, which depends on `$http_accept` (our HTTP `Accept` header). If the header contains `"webp"` substring (using a case-insensitive search), than our variable will be set to `".webp"`, otherwise it will be an empty string.
+This `http`-level snippet defines a variable called `$webp_suffix`, which depends on `$http_accept` (our HTTP `Accept` header). If the header contains `"webp"` substring (using a case-insensitive regular expression), than our variable will be set to `".webp"`, otherwise it will be an empty string.
 
 Strictly speaking defining a default as an empty string is superfluous: this is the default behavior anyway. I added this excessive line here for clarity.
 
