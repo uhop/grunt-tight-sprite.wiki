@@ -47,9 +47,10 @@ formats for sprites:
 - to optimize JPEG I use `jpegtran`, which is a part of standard tools available
   on Linux, and other platforms.
   See [Recipe: compress JPEG with jpegtran](./Recipe:-compress-JPEG-with-jpegtran) for more details.
-- to produce WebP, I generate PNG, and convert it with `cwebp`, which is readily
+- to produce WebP, I generate PNG or JPEG, and convert it with `cwebp`, which is readily
   available on Linux, and other platforms. 
   See [Recipe: compress to WebP](./Recipe:-compress-to-WebP) for more details.
+  - you may want to serve WebP conditionally. See [Recipe: serve WebP with nginx conditionally](./Recipe:-serve-WebP-with-nginx-conditionally) for more details.
 - to produce JPEG XR, I suggest to generate a PNG file, and convert it with
   [ImageMagick](http://www.imagemagick.org/script/formats.php) to JXR.
   See [Recipe: compress to JPEG XR](./Recipe:-compress-to-JPEG-XR) for more details.
