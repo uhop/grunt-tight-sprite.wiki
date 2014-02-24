@@ -70,6 +70,7 @@ http {
  
     location ~* ^/images/.+\.(png|jpg)$ {
       root /home/www-data;
+      add_header Vary Accept;
       try_files $uri$webp_suffix $uri =404;
     }
   }
