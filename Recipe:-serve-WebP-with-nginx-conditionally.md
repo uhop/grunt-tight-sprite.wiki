@@ -87,7 +87,7 @@ Only three parts are important: mime.types should list `webp`, we should define 
 
 nginx uses a file to list mappings from file extensions to MIME types. Usually it is called `mime.types`, and included externally. Make sure that it lists `webp`:
 
-```txt
+```
 image/webp  webp;
 ```
 
