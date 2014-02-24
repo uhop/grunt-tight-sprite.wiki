@@ -1,5 +1,5 @@
-JPEG XR is a next generation image format spearheaded by Microsoft,
-which provides advanced compression options.
+[JPEG XR](http://en.wikipedia.org/wiki/JPEG_XR) is a next generation image format spearheaded
+by Microsoft, which provides advanced compression options.
 While `grunt-tight-sprite` doesn't produce it directly, it is easy to create one.
 
 While there are many utilities to do this compressing as a post-processing step, I came to rely on
