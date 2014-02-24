@@ -120,7 +120,7 @@ This `location`-level directive checks files conditionally breaking on success:
 
 1. Checks a file + a possible `".webp"` suffix, and serves it, if it is found.
 2. Checks a file as it was requested, and serves it, if it is found.
-3. Send `HTTP404` (AKA "not found"), if not found.
+3. Sends `HTTP404` (AKA "not found"), if not found.
 
 Let's go over it in details. We assume that we have file called `image.png` and its possible counterpart `image.png.webp`.
 
