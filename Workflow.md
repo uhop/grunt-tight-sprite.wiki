@@ -42,8 +42,8 @@ Common workflow:
 
 ## Discussion
 
-Obviously the "converter" is geared towards working on legacy projects. From my experience
-the conversion is far from free and requires extensive modifications to the project rendering
+Obviously a "converter" is geared towards working on legacy projects. From my experience
+a conversion is far from free and requires extensive modifications to the project rendering
 this advantage practically moot.
 
 On one project I spent a lot of time converting it to use sprites. This is the process listed here for posterity:
@@ -95,10 +95,10 @@ pseudo-comments, so the tool could assign images to corresponding sprites, and r
 which was not understood by tool (e.g., `background` should be split to `background-image`,
 `background-position`, `background-repeat`, and so on).
 
-The "process" tools require at least the same amount of work for existing projects, but
-greatly reduce friction, when programmers count on them, and incorporate as a part of their process.
-This is where `grunt` comes into the picture. The ideal situation is to start using
-`grunt-tight-sprite` from the beginning. 
+"Process" tools require at least the same amount of work for existing projects, but
+greatly reduce friction, when programmers count on them, and incorporate them as
+a part of their process. This is where `grunt` comes into the picture. The ideal situation
+is to start using `grunt-tight-sprite` from the beginning.
 
 Usually the biggest obstacle for such tools is to use automatically generated CSS class
 names persistently, which means that image files should be named properly, e.g.,
