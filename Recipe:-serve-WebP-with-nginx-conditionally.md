@@ -106,7 +106,7 @@ This `http`-level snippet defines a variable called `$webp_suffix`, which depend
 
 Strictly speaking defining a default as an empty string is superfluous: this is the default behavior anyway. I added this excessive line here for clarity.
 
-Interesting thing about nginx's variable is that they are all lazily calculated, so we can define a lot of them without slowing down our server --- only variables, which we actually use, will be calculated. In our case, it means that adding our variable does not affect serving other non-image files.
+Interesting thing about nginx's variables is that they are all lazily calculated, so we can define a lot of them without slowing down our server --- only variables, which we actually use, will be calculated. In our case, it means that adding our variable does not affect serving other non-image files.
 
 ### `try_files`
 
