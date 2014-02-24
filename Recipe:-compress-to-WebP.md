@@ -1,4 +1,5 @@
-WebP is a next generation image format spearheaded by Google, which provides advanced compression options.
+[WebP](https://developers.google.com/speed/webp/) is a next generation image format spearheaded by Google,
+which provides advanced compression options.
 While `grunt-tight-sprite` doesn't produce it directly, it is easy to create one.
 
 While there are many utilities to do this compressing as a post-processing step, I came to rely on
