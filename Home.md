@@ -1,4 +1,4 @@
-Welcome to the grunt-tight-sprite wiki!
+Welcome to the [grunt-tight-sprite](https://github.com/uhop/grunt-tight-sprite) wiki!
 
 This plugin is a grunt task harness for an efficient sprite packing implemented by [tight-sprite](https://github.com/uhop/tight-sprite) engine, which uses well-known mathematically sound and fully documented algorithms.
 
