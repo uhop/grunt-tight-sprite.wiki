@@ -138,3 +138,7 @@ Let's go over it in details. We assume that we have file called `image.png` and 
    4. Otherwise "not found" is returned.
 
 `try_files` is a core module directive. It may check files on disk, redirect to proxies, or internal locations, and return error codes, all in one directive. See [try_files](http://nginx.org/en/docs/http/ngx_http_core_module.html#try_files) for more details.
+
+## Notes
+
+This recipe was used as a starting point for a blog post [Serve files with nginx conditionally](http://www.lazutkin.com/blog/2014/02/23/serve-files-with-nginx-conditionally/), which contains expanded details. For example, in its appendix it explains why there is no "Recipe: serve JPEG XR with nginx conditionally".
