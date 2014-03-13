@@ -1,4 +1,5 @@
 Type: `String`
+
 Default value: *none*
 
 This options corresponds to [options.template](./options.template), but allows to
