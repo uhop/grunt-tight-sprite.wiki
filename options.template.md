@@ -19,8 +19,10 @@ When it is instantiated following variables are available:
 - **y** -- a vertical position of the image in a sprite in pixels.
 - **w** -- a width of the image in a sprite in pixels.
 - **h** -- a height of the image in a sprite in pixels.
-- **url** -- a relative or absolute path of a generated sprite. See
-  [options.absolute](./options.absolute) for details.
+- **url** -- a relative or absolute path of a generated sprite.
+  See [options.absolute](./options.absolute) for details.
+- **params** -- an arbitrary parameter object passed from `grunt`.
+  See [options.tempateParams](./options.templateParams) for details.
 
 Sometimes we need derived values not presented in the above table. Do not forget that
 `template()` accepts arbitrary JavaScript expressions, so it is possible to calculate
