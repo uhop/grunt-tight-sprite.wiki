@@ -1,5 +1,6 @@
 #### options.jpeg
 Type: `Object`
+
 Default value: `null`
 
 This parameters governs the output type: JPEG (when non-null), or PNG (when null).
