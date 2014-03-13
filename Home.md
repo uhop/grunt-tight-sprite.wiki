@@ -31,6 +31,8 @@ All options are documented with multiple examples:
   in a sprite's CSS file.
 - [options.templateFile](wiki/options.templateFile) --
   alternative way to specify a template as an external file. Default: none.
+- [options.templateParams](wiki/options.templateParams) --
+  a way to pass arbitrary parameters to a template. Default: `{}`.
 
 Useful recipes how to improve your sprites even further:
 
