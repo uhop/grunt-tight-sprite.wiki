@@ -1,4 +1,5 @@
 Type: `String`
+
 Default value: `'sprite_'`
 
 A string value that is used as a prefix for generated CSS class names.
