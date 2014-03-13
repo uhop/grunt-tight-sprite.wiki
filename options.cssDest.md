@@ -1,4 +1,5 @@
 Type: `String`
+
 Default value: *none*
 
 A file name for a generated CSS file. If specified it is used as is. If not,
