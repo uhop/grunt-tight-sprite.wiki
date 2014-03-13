@@ -36,6 +36,7 @@ All options are documented with multiple examples:
 
 Useful recipes how to improve your sprites even further:
 
+- [Best practices: CSS for sprites](wiki/Recipe:-concise-CSS-templates-for-sprites).
 - [Compress PNG with zopflipng](wiki/Recipe:-compress-PNG-with-zopflipng).
 - [Compress JPEG with jpegtran](wiki/Recipe:-compress-JPEG-with-jpegtran).
 - [Compress to WebP](wiki/Recipe:-compress-to-WebP).
