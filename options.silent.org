@@ -1,4 +1,5 @@
 Type: `Boolean`
+
 Default value: `false`
 
 A boolean value that indicates to suppress all informational output to console.
