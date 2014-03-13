@@ -1,4 +1,5 @@
 Type: `Boolean`
+
 Default value: `false`
 
 A boolean value that indicates if an image file's extension should be included in a generated CSS class name.
