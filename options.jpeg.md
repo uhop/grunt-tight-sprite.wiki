@@ -1,4 +1,3 @@
-#### options.jpeg
 Type: `Object`
 
 Default value: `null`
