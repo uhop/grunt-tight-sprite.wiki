@@ -1,4 +1,5 @@
 Type: `Boolean`
+
 Default value: `true`
 
 A boolean value that indicates if an image file's path should be included in a generated CSS class name.
