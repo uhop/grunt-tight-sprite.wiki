@@ -1,4 +1,5 @@
 Type: `Boolean`
+
 Default value: `false`
 
 A boolean value that indicates to use an absolute path of a generated sprite image in CSS.
