@@ -1,4 +1,5 @@
 Type: `String`
+
 Default value: `''`
 
 A string value that specifies a color to be used as a background. By default it is empty,
