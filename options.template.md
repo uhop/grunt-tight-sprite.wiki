@@ -1,4 +1,5 @@
 Type: `String`
+
 Default value: see below
 
 A string value that is used to generate individual entries corresponding
