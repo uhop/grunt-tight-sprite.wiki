@@ -10,31 +10,40 @@ Following documentation is available:
 
 All options are documented with multiple examples:
 
-- [options.absolute](wiki/options.absolute) --
-  indicates to use an absolute path of a generated sprite image in CSS. Default: `false`.
-- [options.background](wiki/options.background) --
-  specifies a color to be used as a background. Default: transparent.
-- [options.classPrefix](wiki/options.classPrefix) --
-  prefix for generated CSS class names. Default: `'sprite_'`.
-- [options.cssDest](wiki/options.cssDest) --
-  file name for a generated CSS file. Default: the same as `dest`, but with `'.css'` extension.
-- [options.includeExt](wiki/options.includeExt) --
-  include image file's extension in a generated CSS class name. Default: `false`.
-- [options.jpeg](wiki/options.jpeg) --
-  object, when specified it generates JPEG, or PNG when `null`. Default: `null` (PNG).
-- [options.includePath](wiki/options.includePath) --
-  include image file's path in a generated CSS class name. Default: `true`.
-- [options.hide](https://github.com/uhop/grunt-tight-sprite/wiki/options.hide) --
-  removes a prefix (usually a path) from a generated CSS class name. Default: `""`.
-- [options.silent](wiki/options.silent) --
-  suppress all informational output to console. Default: `false`.
-- [options.template](wiki/options.template) --
-  string template to generate individual entries corresponding to original source images
-  in a sprite's CSS file.
-- [options.templateFile](wiki/options.templateFile) --
-  alternative way to specify a template as an external file. Default: none.
-- [options.templateParams](wiki/options.templateParams) --
-  a way to pass arbitrary parameters to a template. Default: `{}`.
+- General options:
+  - [options.silent](wiki/options.silent)
+    suppresses all informational output to console. Default: `false`.
+  - [options.cssDest](wiki/options.cssDest) is a file name for a generated CSS file.
+    Default: the same as `dest`, but with `'.css'` extension.
+  - [options.jpeg](wiki/options.jpeg) is an object, when specified it generates JPEG,
+    or PNG when `null`. Default: `null` (PNG).
+  - [options.background](wiki/options.background) specifies a color to be used as a background.
+    Default: transparent.
+- CSS generation options:
+  - [options.absolute](wiki/options.absolute) indicates to use an absolute path of
+    a generated sprite image in CSS. Default: `false`.
+  - Control CSS class names:
+    - [options.classPrefix](wiki/options.classPrefix) is a prefix for generated CSS class names.
+      Default: `'sprite_'`.
+    - [options.includeExt](wiki/options.includeExt) includes image file's extension in
+      a generated CSS class name. Default: `false`.
+    - [options.includePath](wiki/options.includePath) includes image file's path in
+      a generated CSS class name. Default: `true`.
+    - [options.hide](https://github.com/uhop/grunt-tight-sprite/wiki/options.hide)
+      removes a prefix (usually a path) from a generated CSS class name. Default: `""`.
+    - [options.dotSeparator](wiki/options.dotSeparator) is a string, which is used
+      to replace `.` symbols in path names before creating a CSS class name.
+      Default: `"_"`.
+    - [options.pathSeparator](wiki/options.pathSeparator) is a string, which is used
+      to replace `/` or `\` symbols (depends on user's platform) in path names
+      before creating a CSS class name. Default: `"_"`.
+- Template-related options:
+  - [options.template](wiki/options.template) is a string template to generate
+    individual entries corresponding to original source images in a sprite's CSS file.
+  - [options.templateFile](wiki/options.templateFile) offers an alternative way
+    to specify a template as an external file. Default: none.
+  - [options.templateParams](wiki/options.templateParams) offers a way to pass
+    arbitrary parameters to a template. Default: `{}`.
 
 Useful recipes how to improve your sprites even further:
 
