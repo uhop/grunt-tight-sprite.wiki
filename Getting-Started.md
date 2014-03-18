@@ -17,17 +17,18 @@ grunt.loadNpmTasks('grunt-tight-sprite');
 In your project's Gruntfile, add a section named `tight_sprite` to the data object passed into `grunt.initConfig()`.
 
 ```js
+var iconPath = "tests/icons/";
 grunt.initConfig({
   tight_sprite: {
     // describe my sprite
     my_sprite1: {
       options: {
         classPrefix: "",
-        silent: true
+        silent: true,
+        hide: iconPath
       },
-      cwd: "tests/icons",
-      src: ["*/**/*.{png,jpg,jpeg,gif}"],
-      dest: "tests/icons/sprite1.png"
+      src: [iconPath + "*/**/*.{png,jpg,jpeg,gif}"],
+      dest: iconPath + "sprite1.png"
     }
   }
 });
