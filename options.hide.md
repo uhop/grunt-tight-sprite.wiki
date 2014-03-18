@@ -14,7 +14,7 @@ which is used to specify an arbitrary CSS class name prefix.
 
 All examples are based on the test included with this plugin.
 
-### Without `hide`
+### Example #1 (without `hide`)
 
 ```js
 var iconPath = "tests/icons/";
@@ -46,7 +46,7 @@ module.exports = function(grunt) {
 
 The pattern `"tests_icons"` repeats for every CSS class name.
 
-### With `hide`
+### Example #2 (with `hide`)
 
 ```js
 var iconPath = "tests/icons/";
