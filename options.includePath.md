@@ -24,8 +24,10 @@ Default configuration:
 grunt.initConfig({
   tight_sprite: {
     icons: {
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      options: {
+        hide: "images/icons/"
+      },
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.png"
     }
   }
@@ -49,9 +51,9 @@ grunt.initConfig({
     icons: {
       options: {
         includePath: false
+        hide: "images/icons/"
       },
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.png"
     }
   }
