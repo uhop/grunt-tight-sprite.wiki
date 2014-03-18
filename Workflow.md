@@ -161,7 +161,7 @@ One possible scenario:
 
   - Let's write a template for our images, and save it as `sprite.tmpl` next to our `gruntfile`:
 
-    ```
+    ```css
     .<%= className => {
       background-position: -<%= x %>px -<%= y %>px;
       width:  <%= w %>px;
@@ -174,27 +174,29 @@ One possible scenario:
     ```js
     "use strict";
 
+    var imagePath = "assets/images/";
+
     module.exports = function(grunt) {
       grunt.initConfig({
         tight_sprite: {
           sprite_p: {
             options: {
               cssDest: "assets/css/sprite-p.css",
-              templateFile: "sprite.tmpl"
+              templateFile: "sprite.tmpl",
+              hide: imagePath + "pictures/"
             },
-            cwd: "assets/images/pictures",
-            src: ["**/*.{png,jpg,jpeg,gif}"],
-            dest: "assets/images/sprite-p.png"
+            src: [imagePath + "pictures/**/*.{png,jpg,jpeg,gif}"],
+            dest: imagePath + "sprite-p.png"
           },
           sprite_j: {
             options: {
               cssDest: "assets/css/sprite-j.css",
               templateFile: "sprite.tmpl",
+              hide: imagePath + "photos/",
               jpeg: { quality: 85 }
             },
-            cwd: "assets/images/photos",
-            src: ["**/*.{png,jpg,jpeg,gif}"],
-            dest: "assets/images/sprite-j.jpg"
+            src: [imagePath + "photos/**/*.{png,jpg,jpeg,gif}"],
+            dest: imagePath + "sprite-j.jpg"
           }
         }
       });
@@ -213,4 +215,4 @@ One possible scenario:
   in HTML files.
 - Profit! :-)
 
-Do not forget to check common recipes listed [on the main Wiki page](./). If you stuck, or have some questions, please check [FAQ](./FAQ), which is constantly updated to cover more and more ground.
+Do not forget to check common **recipes** listed [on the main Wiki page](./). If you stuck, or have some questions, please check [FAQ](./FAQ), which is constantly updated to cover more and more ground.
