@@ -2,7 +2,7 @@ Type: `String`
 
 Default value: *none*
 
-This options corresponds to [options.template](./options.template), but allows to
+This option corresponds to [options.template](./options.template), but allows to
 specify a template value in an external file.
 
 The alternative way to supply a template is to use [options.template](./options.template).
