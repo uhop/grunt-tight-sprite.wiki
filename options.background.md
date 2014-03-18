@@ -57,7 +57,7 @@ grunt.initConfig({
   tight_sprite: {
     icons: {
       options: {
-        background: "#f00"
+        background: "#f00",
         hide: "images/icons/"
       },
       src: ["images/icons/**/*.png"],
@@ -95,7 +95,7 @@ grunt.initConfig({
   tight_sprite: {
     icons: {
       options: {
-        background: "RGB(0, 0, 255)"
+        background: "RGB(0, 0, 255)",
         hide: "images/icons/"
       },
       src: ["images/icons/**/*.png"],
