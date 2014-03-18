@@ -40,7 +40,7 @@ Useful recipes how to improve your sprites even further:
 
 - [Best practices: CSS for sprites](wiki/Recipe:-concise-CSS-templates-for-sprites).
 - [Rebuild sprite on demand with `newer`](wiki/Recipe:-rebuild-sprite-on-demand-with-%60newer%60).
-- [Rebuild sprite dynamically with `watch`](wiki/Recipe:-rebuild-sprites-dynamically-with-%60watch%60).
+- [Rebuild sprite dynamically with `watch`](wiki/Recipe:-rebuild-sprite-dynamically-with-watch).
 - [Compress PNG with zopflipng](wiki/Recipe:-compress-PNG-with-zopflipng).
 - [Compress JPEG with jpegtran](wiki/Recipe:-compress-JPEG-with-jpegtran).
 - [Compress to WebP](wiki/Recipe:-compress-to-WebP).
