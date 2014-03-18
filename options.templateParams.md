@@ -35,10 +35,10 @@ grunt.initConfig({
     icons: {
       options: {
         templateFile:   "../css/customTemplate.css",
-        templateParams: {cacheBust: new Date().getTime()}
+        templateParams: {cacheBust: new Date().getTime()},
+        hide: "images/icons/"
       },
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.png"
     }
   }
@@ -55,55 +55,5 @@ It will produce a following fragment:
   height: 16px;
 }
 
-...
-```
-
-### Example #1
-
-A custom template used for debugging:
-
-```js
-grunt.initConfig({
-  tight_sprite: {
-    icons: {
-      options: {
-        template: [
-          ".<%= className %> {",
-          "  /* image: <%= name %> */ ",
-          "  /* short: <%= shortName %> */ ",
-          "  background-position: -<%= x %>px -<%= y %>px; ",
-          "  width: <%= w %>px; ",
-          "  height: <%= h %>px;",
-          "",
-          "}",
-          "\n"
-        ].join("\n")
-      },
-      cwd: "images/icons",
-      src: ["**/*.png"],
-      dest: "images/icons.png"
-    }
-  }
-})
-```
-
-It will produce a following fragment:
-
-```css
-.sprite_x16_address_16 {
-  /* image: /home/project/images/icons/16x16/address.png */
-  /* short: 16x16/address.png */
-  background-position: -1568px -144px;
-  width: 16px;
-  height: 16px;
-}
-
-.sprite_x16_block_16 {
-  /* image: /home/project/images/icons/16x16/block.png */
-  /* short: 16x16/block.png */
-  background-position: -1584px -144px;
-  width: 16px;
-  height: 16px;
-}
 ...
 ```
