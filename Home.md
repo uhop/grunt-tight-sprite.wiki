@@ -24,6 +24,8 @@ All options are documented with multiple examples:
   object, when specified it generates JPEG, or PNG when `null`. Default: `null` (PNG).
 - [options.includePath](wiki/options.includePath) --
   include image file's path in a generated CSS class name. Default: `true`.
+- [options.hide](https://github.com/uhop/grunt-tight-sprite/wiki/options.hide) --
+  removes a prefix (usually a path) from a generated CSS class name. Default: `""`.
 - [options.silent](wiki/options.silent) --
   suppress all informational output to console. Default: `false`.
 - [options.template](wiki/options.template) --
