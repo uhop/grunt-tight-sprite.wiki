@@ -33,8 +33,36 @@ Now we use it in HTML:
 <div class="sprite2">...</div>
 ```
 
-Obviously it is easy to generate such CSS with `grunt-tight-sprite` &mdash;
-just specify a proper template. But it is possible to do better than that.
+We can generate a CSS like that using the default template
+(see [options.template](./options.template)), or by specifying it explicitly:
+
+```js
+// ...
+var iconPath = "images/";
+grunt.initConfig({
+  tight_sprite: {
+    my_sprite1: {
+      options: {
+        classPrefix: "",
+        hide: iconPath,
+        template: [
+          ".<%= className %> {",
+          "  background: url(<%= url %>) -<%= x %>px -<%= y %>px no-repeat;",
+          "  width:  <%= w %>px;",
+          "  height: <%= h %>px;",
+          "}",
+          "\n"
+        ].join("\n")
+      },
+      src: [iconPath + "*/*.{png,jpg,jpeg,gif}"],
+      dest: iconPath + "sprite.png"
+    }
+  }
+});
+// ...
+```
+
+But it is possible to do better than that.
 
 ## Best practice: split CSS
 
@@ -77,6 +105,35 @@ Now we use it in HTML:
 ```
 
 Essentially we moved from all-encompassing unique CSS classes, to a two-part declaration: this is a sprite, and we want this specific part of a sprite. The trade-off is obvious: our CSS is smaller, even with `gzip`, yet our HTML became more wordy. In many cases it saves space, while keeping the overhead of looking up two CSS classes reasonably low.
+
+We can generate a CSS like that using a custom template
+(see [options.template](./options.template)):
+
+```js
+// ...
+var iconPath = "images/";
+grunt.initConfig({
+  tight_sprite: {
+    my_sprite1: {
+      options: {
+        classPrefix: "sprite_", // actually this is the default
+        hide: iconPath,
+        template: [
+          ".<%= className %> {",
+          "  background-position: -<%= x %>px -<%= y %>px;",
+          "  width:  <%= w %>px;",
+          "  height: <%= h %>px;",
+          "}",
+          "\n"
+        ].join("\n")
+      },
+      src: [iconPath + "*/*.{png,jpg,jpeg,gif}"],
+      dest: iconPath + "sprite.png"
+    }
+  }
+});
+// ...
+```
 
 ## Best practice: customization
 
@@ -141,5 +198,26 @@ Now we use it in HTML:
 This style of declaration consists of three parts: this is a sprite, this is a type of image we need, and we want this particular part of a sprite. This way we keep CSS even smaller, even with `gzip`, with more wordy HTML. All in all we save even more.
 
 The main drawback is that we should keep track of image sizes, and do not cut 32x32 image from a 16x16 original. In practice, the problem proved to be benign, because all mistakes are easily visible and can be corrected once occurred, and typically such assignment of CSS classes is done only once per HTML element, and left unchanged.
+
+We can generate a CSS like that using a custom template
+(see [options.template](./options.template)):
+
+```js
+// ...
+var iconPath = "images/";
+grunt.initConfig({
+  tight_sprite: {
+    my_sprite1: {
+      options: {
+        hide: iconPath,
+        template: ".<%= className %> { background-position: -<%= x %>px -<%= y %>px; }\n"
+      },
+      src: [iconPath + "*/*.{png,jpg,jpeg,gif}"],
+      dest: iconPath + "sprite.png"
+    }
+  }
+});
+// ...
+```
 
 If for some reason we want to reduce a number of classes, we can go back to two classes by merging `sprite` and `icon_XX` together. Usually drawbacks of this approach (cutting-and-pasting `sprite` several times) outweigh possible performance benefits.
