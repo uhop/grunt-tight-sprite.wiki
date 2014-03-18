@@ -8,7 +8,7 @@ Following documentation is available:
 - [Workflow](wiki/Workflow) -- how to setup a sane workflow with `grunt-tight-sprite`, and why.
 - [FAQ](wiki/FAQ) -- you know what FAQ is :-)
 
-All options are documented with multiple examples:
+All available options documented with multiple examples:
 
 - General options:
   - [options.silent](wiki/options.silent)
@@ -45,7 +45,7 @@ All options are documented with multiple examples:
   - [options.templateParams](wiki/options.templateParams) offers a way to pass
     arbitrary parameters to a template. Default: `{}`.
 
-Useful recipes how to improve your sprites even further:
+Useful recipes (how to improve your sprites even further):
 
 - [Best practices: CSS for sprites](wiki/Recipe:-concise-CSS-templates-for-sprites).
 - [Rebuild sprite on demand with `newer`](wiki/Recipe:-rebuild-sprite-on-demand-with-newer).
