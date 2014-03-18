@@ -36,7 +36,7 @@ Now we use it in HTML:
 Obviously it is easy to generate such CSS with `grunt-tight-sprite` &mdash;
 just specify a proper template. But it is possible to do better than that.
 
-### Best practice: split CSS
+## Best practice: split CSS
 
 Let's separate immutable parts common for all sprites from mutable parts,
 which are specific for every image, using a combo CSS above as a starting point.
