@@ -32,9 +32,9 @@ grunt.initConfig({
         jpeg: {
           quality: 65
         }
+        hide: "tests/pics",
       },
-      cwd: "tests/pics",
-      src: ["*/**/*.{png,jpg,jpeg,gif}"],
+      src: ["tests/pics/*/**/*.{png,jpg,jpeg,gif}"],
       dest: "tests/pics/sprite.jpg"
     }
   },
