@@ -18,7 +18,7 @@ All available options documented with multiple examples:
   - [options.jpeg](wiki/options.jpeg) is an object, when specified it generates JPEG,
     or PNG when `null`. Default: `null` (PNG).
   - [options.background](wiki/options.background) specifies a color to be used as a background.
-    Default: transparent.
+    Default: *transparent*.
 - CSS generation options:
   - [options.absolute](wiki/options.absolute) indicates to use an absolute path of
     a generated sprite image in CSS. Default: `false`.
@@ -41,7 +41,7 @@ All available options documented with multiple examples:
   - [options.template](wiki/options.template) is a string template to generate
     individual entries corresponding to original source images in a sprite's CSS file.
   - [options.templateFile](wiki/options.templateFile) offers an alternative way
-    to specify a template as an external file. Default: none.
+    to specify a template as an external file. Default: *none*.
   - [options.templateParams](wiki/options.templateParams) offers a way to pass
     arbitrary parameters to a template. Default: `{}`.
 
