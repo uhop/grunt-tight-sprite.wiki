@@ -42,7 +42,7 @@ The generated CSS files will include following CSS classes:
 ```
 
 `'sprite_'` is a default CSS class prefix. The rest comes from source file names,
-where dots replaced with underscores.
+where dots are replaced with underscores.
 
 ### Example #2
 
