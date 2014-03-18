@@ -14,8 +14,10 @@ Default configuration (taken from the test):
 grunt.initConfig({
   tight_sprite: {
     sprite1: {
-      cwd: "tests/icons",
-      src: ["*/**/*.{png,jpg,jpeg,gif}"],
+      options: {
+        hide: "tests/icons/"
+      },
+      src: ["tests/icons/*/**/*.{png,jpg,jpeg,gif}"],
       dest: "tests/icons/sprite1"
     }
   }
@@ -46,10 +48,10 @@ grunt.initConfig({
   tight_sprite: {
     sprite1: {
       options: {
-        silent: true
+        silent: true,
+        hide: "tests/icons/"
       },
-      cwd: "tests/icons",
-      src: ["*/**/*.{png,jpg,jpeg,gif}"],
+      src: ["tests/icons/*/**/*.{png,jpg,jpeg,gif}"],
       dest: "tests/icons/sprite1"
     }
   }
