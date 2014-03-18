@@ -19,8 +19,10 @@ Use the default (a transparent background):
 grunt.initConfig({
   tight_sprite: {
     icons: {
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      options: {
+        hide: "images/icons/"
+      },
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.png"
     }
   }
@@ -36,10 +38,10 @@ grunt.initConfig({
   tight_sprite: {
     icons: {
       options: {
-        background: "white"
+        background: "white",
+        hide: "images/icons/"
       },
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.png"
     }
   }
@@ -56,9 +58,9 @@ grunt.initConfig({
     icons: {
       options: {
         background: "#f00"
+        hide: "images/icons/"
       },
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.png"
     }
   }
@@ -74,10 +76,10 @@ grunt.initConfig({
   tight_sprite: {
     icons: {
       options: {
-        background: "#00FF00"
+        background: "#00FF00",
+        hide: "images/icons/"
       },
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.png"
     }
   }
@@ -94,9 +96,9 @@ grunt.initConfig({
     icons: {
       options: {
         background: "RGB(0, 0, 255)"
+        hide: "images/icons/"
       },
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.png"
     }
   }
