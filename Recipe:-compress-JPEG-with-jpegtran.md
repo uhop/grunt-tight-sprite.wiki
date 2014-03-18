@@ -31,8 +31,8 @@ grunt.initConfig({
       options: {
         jpeg: {
           quality: 65
-        }
-        hide: "tests/pics",
+        },
+        hide: "tests/pics"
       },
       src: ["tests/pics/*/**/*.{png,jpg,jpeg,gif}"],
       dest: "tests/pics/sprite.jpg"
