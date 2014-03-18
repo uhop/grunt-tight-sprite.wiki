@@ -80,10 +80,10 @@ grunt.initConfig({
           "",
           "}",
           "\n"
-        ].join("\n")
+        ].join("\n"),
+        hide: "images/icons/"
       },
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.png"
     }
   }
