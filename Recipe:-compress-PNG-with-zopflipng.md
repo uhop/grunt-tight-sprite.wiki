@@ -28,8 +28,10 @@ grunt.loadNpmTasks('grunt-exec');
 grunt.initConfig({
   tight_sprite: {
     icons: {
-      cwd: "tests/icons",
-      src: ["*/**/*.{png,jpg,jpeg,gif}"],
+      options: {
+        hide: "tests/icons"
+      }
+      src: ["tests/icons/*/**/*.{png,jpg,jpeg,gif}"],
       dest: "tests/icons/sprite.png"
     }
   },
