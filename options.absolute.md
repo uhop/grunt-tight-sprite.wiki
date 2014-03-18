@@ -55,8 +55,10 @@ Different placement of a CSS file:
 grunt.initConfig({
   tight_sprite: {
     icons: {
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      options: {
+        hide: "images/icons/"
+      },
+      src: ["images/icons/**/*.png"],
       css:  "css/icons.css",
       dest: "images/icons.png"
     }
@@ -84,10 +86,10 @@ grunt.initConfig({
   tight_sprite: {
     icons: {
       options: {
-        absolute: true
+        absolute: true,
+        hide: "images/icons/"
       },
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      src: ["images/icons/**/*.png"],
       css:  "css/icons.css",
       dest: "images/icons.png"
     }
