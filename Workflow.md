@@ -53,12 +53,12 @@ On one project I spent a lot of time converting it to use sprites. This is the p
 
    ```css
    .sprite_image {
-     background-image: url(../images/image.jpg);
-     background-position: -100px -200px;
-     background-repeat: no-repeat;
-     width: 32px;
-     height: 32px;
-     display: inline-block;
+      background-image: url(../images/image.jpg);
+      background-position: -100px -200px;
+      background-repeat: no-repeat;
+      width: 32px;
+      height: 32px;
+      display: inline-block;
    }
    ```
 
