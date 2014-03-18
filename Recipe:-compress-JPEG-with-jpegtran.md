@@ -5,6 +5,12 @@ to do this compressing as a post-processing step, I came to rely on [jpegtran][]
 a part of official JPEG tools package. In this recipe I call it using
 [grunt-exec](https://npmjs.org/package/grunt-exec) plugin.
 
+Recently Mozilla introduced a new project: [mozjpeg][].
+Its goal is "to provide a production-quality JPEG encoder that improves compression while
+maintaining compatibility with the vast majority of deployed decoders."
+The project looks promising. If you want to experiment with it, you can apply this recipe
+using [mozjpeg][] utilities instead of [jpegtran][].
+
 ## Installing dependencies
 
 First, you should install [jpegtran][] as described on its web page.
@@ -57,3 +63,4 @@ grunt sprite
 ```
 
 [jpegtran]: http://jpegclub.org/jpegtran/
+[mozjpeg]:  https://blog.mozilla.org/research/2014/03/05/introducing-the-mozjpeg-project/
