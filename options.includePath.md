@@ -50,7 +50,7 @@ grunt.initConfig({
   tight_sprite: {
     icons: {
       options: {
-        includePath: false
+        includePath: false,
         hide: "images/icons/"
       },
       src: ["images/icons/**/*.png"],
