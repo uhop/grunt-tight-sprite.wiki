@@ -15,6 +15,10 @@ It is important to know that this setting can affect a destination file name. If
 has an extension, it is used as is, but if there is no extension, `'.png'` or `'.jpg'`
 will be added depending on `options.jpeg` value.
 
+It is recommended to specify an extension explicitly in order to use `grunt-tight-sprite`
+task with other plugins, like `grunt-newer` (see
+[Recipe: rebuild sprite on demand with newer](./Recipe:-rebuild-sprite-on-demand-with-newer)).
+
 ## Examples
 
 ### Example #1
@@ -25,8 +29,10 @@ Default configuration:
 grunt.initConfig({
   tight_sprite: {
     icons: {
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      options: {
+        hide: "images/icons/"
+      },
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.png"
     }
   }
@@ -46,10 +52,10 @@ grunt.initConfig({
       options: {
         jpeg: {
           quality: 85
-        }
+        },
+        hide: "images/icons/"
       },
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.jpeg"
     }
   }
@@ -67,10 +73,10 @@ grunt.initConfig({
   tight_sprite: {
     icons: {
       options: {
-        jpeg: null
+        jpeg: null,
+        hide: "images/icons/"
       },
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.xyz"
     }
   }
@@ -90,10 +96,10 @@ grunt.initConfig({
       options: {
         jpeg: {
           quality: 90
-        }
+        },
+        hide: "images/icons/"
       },
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      src: ["images/icons/**/*.png"],
       dest: "images/icons.xyz"
     }
   }
@@ -110,8 +116,10 @@ Regular PNG with an automatic file extension:
 grunt.initConfig({
   tight_sprite: {
     icons: {
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      options: {
+        hide: "images/icons/"
+      },
+      src: ["images/icons/**/*.png"],
       dest: "images/icons"
     }
   }
@@ -131,10 +139,10 @@ grunt.initConfig({
       options: {
         jpeg: {
           progressive: true
-        }
+        },
+        hide: "images/icons/"
       },
-      cwd: "images/icons",
-      src: ["**/*.png"],
+      src: ["images/icons/**/*.png"],
       dest: "images/icons"
     }
   }
