@@ -112,7 +112,24 @@ A fragment of CSS file generated with the default template:
 
 ### Example #2: debugging
 
-A custom template used for debugging:
+A custom template used for debugging can be specified like that:
+
+```js
+grunt.initConfig({
+  tight_sprite: {
+    sprite2: {
+      options: {
+        hide: iconPath,
+        templateFile: "./sprite2.tmpl"
+      },
+      src:  [iconPath + "*/**/*.{png,jpg,jpeg,gif}"],
+      dest: iconPath + "sprite2.png"
+    }
+  }
+});
+```
+
+`sprite2.tmpl` file:
 
 ```
 .<%= className %> {
@@ -147,6 +164,24 @@ It will produce a following fragment:
 
 ### Example #3: the fragment mode
 
+```js
+grunt.initConfig({
+  tight_sprite: {
+    sprite3: {
+      options: {
+        hide: iconPath,
+        fragment: true, // the default
+        templateFile: "./sprite3.tmpl"
+      },
+      src:  [iconPath + "*/**/*.{png,jpg,jpeg,gif}"],
+      dest: iconPath + "sprite3.png"
+    }
+  }
+});
+```
+
+`sprite3.tmpl` file:
+
 ```
 .<%= className %> {background-position: -<%= x %>px -<%= y %>px; width: <%= w %>px; height: <%= h %>px;}
 ```
@@ -167,6 +202,23 @@ To trigger this mode you should set [options.fragment](./options.fragment) to `f
 This example demonstrates how to use expressions to half off all pixel values, and how
 to iterate over all rectangles.
 
+```js
+grunt.initConfig({
+  tight_sprite: {
+    sprite4: {
+      options: {
+        hide: iconPath,
+        fragment: false,
+        templateFile: "./sprite4.tmpl"
+      },
+      src:  [iconPath + "*/**/*.{png,jpg,jpeg,gif}"],
+      dest: iconPath + "sprite4.png"
+    }
+  }
+});
+```
+
+`sprite4.tmpl` file:
 
 ```
 .sprite {
