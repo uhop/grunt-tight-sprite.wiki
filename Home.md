@@ -38,12 +38,14 @@ All available options documented with multiple examples:
       to replace `/` or `\` symbols (depends on user's platform) in path names
       before creating a CSS class name. Default: `"_"`.
 - Template-related options:
-  - [options.template](wiki/options.template) is a string template to generate
-    individual entries corresponding to original source images in a sprite's CSS file.
-  - [options.templateFile](wiki/options.templateFile) offers an alternative way
-    to specify a template as an external file. Default: *none*.
+  - [options.fragment](wiki/options.fragment) treats template as a fragment for individual
+    images, when set, and as a complete sprite CSS template otherwise. Default: `true`.
+  - [options.templateFile](wiki/options.templateFile) is a name of an external file
+    with a template to generate a custom CSS file. Default: *none*.
   - [options.templateParams](wiki/options.templateParams) offers a way to pass
     arbitrary parameters to a template. Default: `{}`.
+  - **deprecated since 0.2.0:** [options.template](wiki/options.template) is a string template
+    to generate sprite's CSS file.
 
 Useful recipes (how to improve your sprites even further):
 
