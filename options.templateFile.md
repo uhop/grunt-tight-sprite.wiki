@@ -233,7 +233,7 @@ grunt.initConfig({
 <% images.forEach(function(image){ %>
 .<%= image.className %> {
   background-position: -<%= image.x / 2 %>px -<%= image.y / 2 %>px;
-  width: <%= image.w / 2 %>px;
+  width:  <%= image.w / 2 %>px;
   height: <%= image.h / 2 %>px;
 }
 <% }); %>
@@ -251,13 +251,13 @@ It produces an output similar to this:
 
 .sprite_x16_address_16 {
   background-position: -888px -72px;
-  width: 8px;
+  width:  8px;
   height: 8px;
 }
 
 .sprite_x16_block_16 {
   background-position: -880px -72px;
-  width: 8px;
+  width:  8px;
   height: 8px;
 }
 /* ... */
