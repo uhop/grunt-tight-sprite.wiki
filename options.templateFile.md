@@ -12,8 +12,8 @@ when it is called on a per-image basis (the default), and the output of each fra
 a CSS file, and when it is used to generate a CSS file using logic encoded in a template itself.
 
 The alternative way (deprecated since 0.2.0) to supply a template is to use
-[options.templateFile](./options.templateFile). If both are specified at the same time,
-`options.template` supersedes `options.templateFile`.
+[options.template](./options.template). If both are specified at the same time,
+[options.template](./options.template) supersedes `options.templateFile`.
 
 An external template can embed arbitrary JavaScript, yet it cannot access variables,
 and functions defined elsewhere. In order to reduce this limitation, we can use
