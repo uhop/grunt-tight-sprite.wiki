@@ -2,7 +2,7 @@ Type: `String`
 
 Default value: *none*
 
-A string value that points to a file using normal Grunt rules. A file's content is used
+A string value that points to a file using normal `grunt` rules. A file's content is used
 to generate a sprite's CSS file. It should be a regular template understood by
 [Underscore's template()](http://underscorejs.org/#template) or
 [Lo-Dash's template()](http://lodash.com/docs#template) (the latter is used to compile it).
