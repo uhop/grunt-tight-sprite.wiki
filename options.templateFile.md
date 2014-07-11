@@ -203,7 +203,7 @@ It produces an output similar to this:
 To trigger this mode you should set [options.fragment](./options.fragment) to `false`.
 
 This example demonstrates how to use expressions to half off all pixel values, and how
-to iterate over all rectangles.
+to iterate over all images.
 
 ```js
 grunt.initConfig({
