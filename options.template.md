@@ -2,7 +2,7 @@ Type: `String`
 
 Default value: see below
 
-**This parameter is deprecated as of 0.2.0.**
+**This parameter is deprecated as of 0.2.0.** Use [options.templateFile](./options.templateFile) instead.
 
 A string value that is used as a template to generate a sprite's CSS file.
 The alternative way to supply a template is to use [options.templateFile](./options.templateFile).
@@ -21,5 +21,5 @@ Switching to a different set of delimiters is possible, yet makes code unportabl
 `options.template` and [options.templateFile](./options.templateFile). Changing delimiters for
 external files, will break all existing installations.
 
-Giving all, and the popularity of [options.templateFile](./options.templateFile), it was decided
+Giving all that, and the popularity of [options.templateFile](./options.templateFile), it was decided
 to deprecate `options.template`.
