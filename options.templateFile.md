@@ -65,7 +65,7 @@ or any other type of text file, custom-tailored for our unique project.
 
 When it is instantiated following variables are available:
 
-- **rectangles** -- an array of individual objects described in details in the previous section.
+- **images** -- an array of individual objects described in details in the previous section.
   Its elements are used to instantiate a template when in the fragment mode. This array is usually
   used to generate individual CSS classes for every image.
 - **url** -- a relative or absolute path of a generated sprite.
@@ -75,6 +75,9 @@ When it is instantiated following variables are available:
   - **h** -- a height of the generated sprite in pixels.
 - **params** -- an arbitrary parameter object passed from `grunt`.
   See [options.tempateParams](./options.templateParams) for details.
+
+`url`, `size`, and `params` properties are the same objects in both sprite and fragment modes.
+All items of `images` have these properties duplicated for convenience.
 
 See examples below.
 
@@ -227,11 +230,11 @@ grunt.initConfig({
   background-size: <%= size.w / 2 %>px <%= size.h / 2 %>px;
 }
 
-<% rectangles.forEach(function(rect){ %>
-.<%= rect.className %> {
-  background-position: -<%= rect.x / 2 %>px -<%= rect.y / 2 %>px;
-  width: <%= rect.w / 2 %>px;
-  height: <%= rect.h / 2 %>px;
+<% images.forEach(function(image){ %>
+.<%= image.className %> {
+  background-position: -<%= image.x / 2 %>px -<%= image.y / 2 %>px;
+  width: <%= image.w / 2 %>px;
+  height: <%= image.h / 2 %>px;
 }
 <% }); %>
 ```
