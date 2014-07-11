@@ -3,10 +3,7 @@ Type: `Object`
 Default value: `{}`
 
 This is a way to pass additional parameters to a template engine.
-While `grunt` allows to use arbitrary JavaScript, which can be used
-to generate a template with predetermined static inclusions
-(see [options.template](./options.template)),
-this option is more useful for passing parameters to a template
+This option was designed for passing parameters to a template
 specified as an external file
 (see [options.templateFile](./options.templateFile)).
 
@@ -48,12 +45,11 @@ grunt.initConfig({
 It will produce a following fragment:
 
 ```css
-...
+/* ... */
 .sprite_x16_address_16 {
   background: url(sprite1.png?cacheBust=1293723384552) -1568px -144px no-repeat;
   width: 16px;
   height: 16px;
 }
-
-...
+/* ... */
 ```
