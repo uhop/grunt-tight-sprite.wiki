@@ -35,7 +35,8 @@ grunt.initConfig({
   exec: {
     compress_icons: {
         cmd: "cwebp -preset icon -m 6" +
-          "-o <%= tight_sprite.icons.dest %>.webp <%= tight_sprite.icons.dest %>"
+          "-o <%= tight_sprite.icons.dest %>.webp " +
+          "<%= tight_sprite.icons.dest %>"
     }
   }
 });
