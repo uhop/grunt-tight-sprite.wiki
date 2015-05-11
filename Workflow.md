@@ -165,7 +165,7 @@ One possible scenario:
     .<%= className => {
       background-position: -<%= x %>px -<%= y %>px;
       width:  <%= w %>px;
-      height: <%= y %>px;
+      height: <%= h %>px;
     }
     ```
 
