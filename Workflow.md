@@ -7,7 +7,7 @@ Generally all image spriting tools can be divided into two broad categories:
 
 ## Converters
 
-Converters typically deal with existing assets (images, CSS, HTML), and can parse false, detect used images, sprite them, and edit existing CSS and HTML to use sprites.
+Converters typically deal with existing assets (images, CSS, HTML), and can parse files, detect used images, sprite them, and edit existing CSS and HTML to use sprites.
 
 There are numerous technical problems with this approach:
 
