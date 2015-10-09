@@ -1,5 +1,5 @@
 In most cases a sprite should be generated once, and updated only when one of source images
-was updated. Keeping track of it a tedious task, and in the *nix world there are several
+was updated. Keeping track of it is a tedious task, and in the *nix world there are several
 utilities for that. The most used is the venerable `make`.
 There is a `grunt` plugin that implements this functionality:
 [grunt-newer](https://www.npmjs.org/package/grunt-newer).
