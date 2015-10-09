@@ -139,8 +139,8 @@ One possible scenario:
   - Now imagine that our artists already put all graphics into `pictures/` sub-folder,
     and all photos into `photos/` sub-folder. We can use this information to produce
     two different sprites. (Obviously we can split files differently, e.g., using
-    a file extension as hint, or sometimes this information is encoded into a name as
-    a prefix or a suffix of some sort -- we can do `grunt` facilities to select proper
+    a file extension as a hint, or sometimes this information is encoded into a name as
+    a prefix/suffix of some sort -- we can do `grunt` facilities to select proper
     files with wildcards.)
 - Now it is time to write some code:
   - Let's add CSS rules for both sprites in an appropriate CSS file:
